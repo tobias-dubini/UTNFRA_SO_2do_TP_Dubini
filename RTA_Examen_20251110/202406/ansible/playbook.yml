@@ -1,0 +1,23 @@
+---
+- name: Playbook del TP2 - Tobias Dubini
+  hosts: local
+  become: yes
+  tasks:
+    - name: Crear carpeta de práctica
+      file:
+        path: /tmp/ansible_dubini
+        state: directory
+        mode: '0755'
+
+    - name: Copiar archivo con datos del alumno
+      copy:
+        dest: /tmp/ansible_dubini/info.txt
+        content: |
+          Alumno: Tobias Dubini
+          Materia: Arquitectura y Sistemas Operativos
+          Actividad: 2do Parcial 2025
+
+    - name: Mostrar mensaje de finalización
+      debug:
+        msg: "Playbook ejecutado correctamente por Tobias Dubini"
+

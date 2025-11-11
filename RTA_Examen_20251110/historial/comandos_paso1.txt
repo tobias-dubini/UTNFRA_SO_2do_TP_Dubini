@@ -1,0 +1,6 @@
+sudo adduser dubini
+sudo passwd dubini
+sudo su
+ls
+cat vagrant
+cat << EOF > dubini
