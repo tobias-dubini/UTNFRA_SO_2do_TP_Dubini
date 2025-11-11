@@ -1,0 +1,8 @@
+---
+- name: Crear carpeta compartida para el grupo
+  file:
+    path: /TP2_Compartido
+    state: directory
+    mode: '2775'
+    owner: root
+    group: grupo_recu

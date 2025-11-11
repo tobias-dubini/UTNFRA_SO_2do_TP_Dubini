@@ -1,0 +1,11 @@
+---
+- name: Asignar permisos a las carpetas de los usuarios
+  file:
+    path: "/home/{{ item }}"
+    owner: "{{ item }}"
+    group: grupo_recu
+    mode: '0750'
+  loop:
+    - juan
+    - sofi
+    - carlos

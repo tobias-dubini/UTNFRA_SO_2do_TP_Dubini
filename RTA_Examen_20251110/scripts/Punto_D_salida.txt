@@ -1,0 +1,42 @@
+
+PLAY [Playbook Recuperatorio TP2 - Tobias Dubini] ******************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [localhost]
+
+TASK [usuarios : Crear grupo recuperatorio] ************************************
+ok: [localhost]
+
+TASK [usuarios : Crear usuarios del TP2] ***************************************
+ok: [localhost] => (item=juan)
+ok: [localhost] => (item=sofi)
+ok: [localhost] => (item=carlos)
+
+TASK [carpetas : Crear carpeta compartida para el grupo] ***********************
+ok: [localhost]
+
+TASK [permisos : Asignar permisos a las carpetas de los usuarios] **************
+ok: [localhost] => (item=juan)
+ok: [localhost] => (item=sofi)
+ok: [localhost] => (item=carlos)
+
+TASK [sudoers : Agregar grupo_recu al archivo sudoers] *************************
+ok: [localhost]
+
+PLAY RECAP *********************************************************************
+localhost                  : ok=6    changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
+===== Verificando grupo creado =====
+grupo_recu:x:1003:juan,sofi,carlos
+===== Verificando usuarios =====
+juan:x:1003:1004::/home/juan:/bin/bash
+sofi:x:1004:1005::/home/sofi:/bin/bash
+carlos:x:1005:1006::/home/carlos:/bin/bash
+===== Verificando carpeta compartida =====
+drwxrwsr-x 2 root grupo_recu 4096 Nov 11 17:05 /TP2_Compartido
+===== Verificando permisos en los home =====
+drwxr-x--- 2 carlos grupo_recu 4096 Nov 11 17:05 /home/carlos
+drwxr-x--- 2 juan   grupo_recu 4096 Nov 11 17:05 /home/juan
+drwxr-x--- 2 sofi   grupo_recu 4096 Nov 11 17:05 /home/sofi
+===== Verificando sudoers =====
+%grupo_recu ALL=(ALL) NOPASSWD:ALL

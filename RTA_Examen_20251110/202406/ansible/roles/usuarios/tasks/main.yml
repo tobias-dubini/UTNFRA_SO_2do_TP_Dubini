@@ -1,0 +1,16 @@
+---
+- name: Crear grupo recuperatorio
+  group:
+    name: grupo_recu
+    state: present
+
+- name: Crear usuarios del TP2
+  user:
+    name: "{{ item }}"
+    groups: grupo_recu
+    create_home: yes
+    shell: /bin/bash
+  loop:
+    - juan
+    - sofi
+    - carlos

@@ -1,0 +1,7 @@
+version: '3'
+services:
+  web:
+    image: tobiasdubini/nginx_tp2:latest
+    build: .
+    ports:
+      - "8080:80"

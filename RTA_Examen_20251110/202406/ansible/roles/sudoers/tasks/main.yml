@@ -1,0 +1,8 @@
+---
+- name: Agregar grupo_recu al archivo sudoers
+  lineinfile:
+    path: /etc/sudoers
+    state: present
+    regexp: '^%grupo_recu'
+    line: '%grupo_recu ALL=(ALL) NOPASSWD:ALL'
+    validate: 'visudo -cf %s'

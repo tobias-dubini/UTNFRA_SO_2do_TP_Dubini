@@ -1,0 +1,10 @@
+---
+- name: Playbook Recuperatorio TP2 - Tobias Dubini
+  hosts: local
+  become: yes
+
+  roles:
+    - usuarios
+    - carpetas
+    - permisos
+    - sudoers
