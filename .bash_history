@@ -182,3 +182,18 @@ cd UTNFRA_SO_2do_TP_Dubini
 cp -r ~/UTN-FRA_SO_Examenes/202406 ./
 cp -r ~/RTA_Examen_20251110 ./
 history -a
+cp ~/.bash_history ./
+ls -l
+ls -la | grep bash_history
+cp ~/.bash_history ./
+git status
+git add 202406 RTA_Examen_20251110 .bash_history
+git commit -m "Entrega 2do Parcial 2025 - Tobias Dubini"
+git config --global user.email "tobias.dubini@ejemplo.com"
+git config --global user.name "Tobias Dubini"
+git commit -m "Entrega 2do Parcial 2025 - Tobias Dubini"
+git push
+git push origin main
+whoami
+nano ~/.bash_history
+history -a
