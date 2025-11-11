@@ -1,0 +1,1 @@
+Hola Profe!!!, me estoy dando cuenta que tuve un error desde cuando arranque pero es el tercer trabajo que hago y no llego a tiempo, me hago cargo del error, fue a la hora de particionar los discos y dividirlos en 3, no lo hice con los nombres adecuados y aunque lo pude hacer arrastre el problema

@@ -1,0 +1,4 @@
+Alumno: Tobias Dubini
+Materia: Arquitectura y Sistemas Operativos
+Examen: 2do Parcial 2025
+
